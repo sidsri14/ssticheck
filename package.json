@@ -1,0 +1,31 @@
+{
+  "name": "ssticheck",
+  "version": "0.1.0",
+  "description": "Audit template code for server-side template injection shapes",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ssticheck": "bin/ssticheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ssti",
+    "template-injection",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
